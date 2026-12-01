@@ -1,0 +1,80 @@
+[
+ {
+  "id": "alice",
+  "tenant": "acme",
+  "roles": [
+   "employee"
+  ],
+  "label": "Alice (Acme, employee)"
+ },
+ {
+  "id": "bob",
+  "tenant": "acme",
+  "roles": [
+   "employee"
+  ],
+  "label": "Bob (Acme, employee)"
+ },
+ {
+  "id": "sara",
+  "tenant": "acme",
+  "roles": [
+   "employee",
+   "hr"
+  ],
+  "label": "Sara (Acme, HR)"
+ },
+ {
+  "id": "ethan",
+  "tenant": "acme",
+  "roles": [
+   "employee",
+   "engineering"
+  ],
+  "label": "Ethan (Acme, engineer)"
+ },
+ {
+  "id": "olivia",
+  "tenant": "acme",
+  "roles": [
+   "employee",
+   "exec"
+  ],
+  "label": "Olivia (Acme, CEO)"
+ },
+ {
+  "id": "gabe",
+  "tenant": "globex",
+  "roles": [
+   "employee"
+  ],
+  "label": "Gabe (Globex, employee)"
+ },
+ {
+  "id": "hana",
+  "tenant": "globex",
+  "roles": [
+   "employee",
+   "hr"
+  ],
+  "label": "Hana (Globex, HR)"
+ },
+ {
+  "id": "omar",
+  "tenant": "globex",
+  "roles": [
+   "employee",
+   "exec"
+  ],
+  "label": "Omar (Globex, CEO)"
+ },
+ {
+  "id": "ian",
+  "tenant": "initech",
+  "roles": [
+   "employee",
+   "engineering"
+  ],
+  "label": "Ian (Initech, engineer)"
+ }
+]

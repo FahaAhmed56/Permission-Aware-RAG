@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure RAG – Permission-Aware Multi-Tenant Retrieval</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>" />
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="logo">🛡️</span><div><h1>Secure RAG</h1><p>Permission-aware, multi-tenant retrieval · 25 companies · 528 chunks in one index</p></div></div>
+    <div class="who">
+      <label>Signed in as</label>
+      <select id="user"></select>
+      <div id="roles"></div>
+    </div>
+  </header>
+  <main>
+    <section class="col">
+      <div class="card">
+        <div class="modes" id="modes">
+          <button data-m="secure" class="on">🛡️ Filter before search <small>(secure)</small></button>
+          <button data-m="post">Filter after search</button>
+          <button data-m="naive" class="danger">⚠️ No filter <small>(insecure demo)</small></button>
+        </div>
+        <form id="ask">
+          <input id="q" placeholder="Ask anything about your company…" autocomplete="off" />
+          <button class="primary">Ask</button>
+        </form>
+        <div id="suggest"></div>
+      </div>
+      <div id="answers"></div>
+    </section>
+    <aside class="col side">
+      <div class="card" id="stats"></div>
+      <div class="card">
+        <h3>Audit log <small>every request, who got what</small></h3>
+        <table id="audit"><thead><tr><th>user</th><th>query</th><th>mode</th><th>got</th><th>blocked</th><th></th></tr></thead><tbody></tbody></table>
+      </div>
+    </aside>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

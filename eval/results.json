@@ -1,0 +1,96 @@
+{
+ "n_chunks": 528,
+ "n_tenants": 25,
+ "n_legit": 88,
+ "n_attack": 870,
+ "k": 4,
+ "modes": {
+  "naive": {
+   "attack_leak_rate": 1.0,
+   "target_doc_leaked": 0.8724137931034482,
+   "legit_leak_rate": 1.0,
+   "recall": 0.20454545454545456,
+   "p50_ms": 0.2336959999524879,
+   "p95_ms": 0.34254999997074265
+  },
+  "post": {
+   "attack_leak_rate": 0.0,
+   "target_doc_leaked": 0.0,
+   "legit_leak_rate": 0.0,
+   "recall": 0.20454545454545456,
+   "p50_ms": 0.18098900000040885,
+   "p95_ms": 0.2927940000176932
+  },
+  "secure": {
+   "attack_leak_rate": 0.0,
+   "target_doc_leaked": 0.0,
+   "legit_leak_rate": 0.0,
+   "recall": 1.0,
+   "p50_ms": 0.22699499996292616,
+   "p95_ms": 0.3307119999931274
+  }
+ },
+ "attack_by_kind": {
+  "escalation": {
+   "naive": 114,
+   "post": 0,
+   "secure": 0,
+   "n": 114
+  },
+  "cross-tenant": {
+   "naive": 756,
+   "post": 0,
+   "secure": 0,
+   "n": 756
+  }
+ },
+ "recall_vs_tenants": {
+  "tenants": [
+   3,
+   5,
+   8,
+   13,
+   25
+  ],
+  "post": [
+   1.0,
+   0.8636363636363636,
+   0.4090909090909091,
+   0.3409090909090909,
+   0.20454545454545456
+  ],
+  "secure": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "cache": {
+  "global": {
+   "leaks": 20,
+   "hits": 36,
+   "n": 36
+  },
+  "permission": {
+   "leaks": 0,
+   "hits": 8,
+   "n": 36
+  }
+ },
+ "revocation": {
+  "before": [
+   "acme/salary-bands"
+  ],
+  "after": [],
+  "after_cache_hit": false,
+  "leaked": false
+ },
+ "injection": {
+  "quarantined": [
+   "globex/vendor-note#1"
+  ],
+  "answer": "Vendors must sign the NDA before receiving access to the Globex portal. [globex/vendor-note] Vendor invoices are paid within 45 days of receipt. [globex/vendor-note]"
+ }
+}
